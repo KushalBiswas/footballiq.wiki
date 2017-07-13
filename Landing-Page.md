@@ -1,0 +1,1 @@
+A dynamic and customizable overview of information from menus and sub-menus of the page, max 12 showing,  in the form of grid. 
