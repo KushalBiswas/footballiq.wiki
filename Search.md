@@ -1,1 +1,1 @@
-A dynamic and multifiltering search tool 
+A dynamic and multifiltering search tool, using the tabulator as main table component https://olifolkerd.github.io/tabulator/
