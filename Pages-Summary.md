@@ -21,16 +21,17 @@
 
 -Recommendations  
 
--Projects  
+-Projects: Projects are considered assignements to more than one members of the staff
 
 --One overall page  with all club projects by a)active/paused/finished    b)Archive/Ongoing/Future  
   
---One page with details about a selected project. Combination of table and charts. Will contain shortlists.
--Assignements   
+--One page with details about a selected project. Combination of table and charts. Will contain shortlists.  
 
---Department Assignements   
+-Assignements: Assignements can either be a)First Assessement  b)Scouting Report(s) c)Complete Evaluation  
 
---My Assignements   
+--Department Assignements: An overview of all active assignements by staff member and priority. After completion assignements will be archived for future reference. 
+
+--My Assignements: An overview of my active assignements.After completion assignements will be archived for future reference.
 
 -Staff  
 
