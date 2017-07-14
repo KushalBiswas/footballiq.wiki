@@ -35,12 +35,20 @@
 
 -Staff  
 
--Network
---Agents
---Independent Scouts 
-11. Own Team 
-12. Smart Notifications
-13. Tasks 
-14. Calendar
-15. Messaging 
-16. Settings
+-Network  
+
+--Agents  
+
+--Independent Scouts  
+
+11. Own Team   
+
+12. Smart Notifications   
+
+13. Tasks   
+
+14. Calendar  
+
+15. Messaging   
+
+16. Settings  
