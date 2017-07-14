@@ -13,15 +13,15 @@ Dynamic and customizable overview of information from menus and sub-menus of the
 
 -All Competitions Page: Top half page interactive world map graph, loaded with all competitions available in the database by Country,  low half page table with rows of the competitions and information (league coefficient, market value, stats and attributes for passing, offensive, defensive, duels, aerial, set pieces,  +combos) in columns. Same logic in filtering as with the search tool, excluding ranges. Click on a competition to view in more detail.  
 
--Competition Page: The page with more detailed information about a selected competition. #
+-Competition Profile: The page with more detailed information about a selected competition. #  
 
+-Team Profile: The page with detailed information about a team and its players. Information > team overalls + >per player #
 
-9. Teams
-10. Analysis Tool 
-11. Department 
-12. Own Team 
-13. Smart Notifications
-14. Tasks 
-15. Calendar
-16. Messaging 
-17. Settings
+9. Analysis Tool 
+10. Department 
+11. Own Team 
+12. Smart Notifications
+13. Tasks 
+14. Calendar
+15. Messaging 
+16. Settings
