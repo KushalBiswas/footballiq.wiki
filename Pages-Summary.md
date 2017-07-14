@@ -17,7 +17,26 @@
 -Team Profile: The page with detailed information about a team and its players. Information > team overalls + >per player #
 
 9. Analysis Tool 
-10. Department 
+10. Department: The main page for overseeing all workgroup activities.   
+
+-Recommendations  
+
+-Projects  
+
+--One overall page  with all club projects by a)active/paused/finished    b)Archive/Ongoing/Future  
+  
+--One page with details about a selected project. Combination of table and charts. Will contain shortlists.
+-Assignements   
+
+--Department Assignements   
+
+--My Assignements   
+
+-Staff  
+
+-Network
+--Agents
+--Independent Scouts 
 11. Own Team 
 12. Smart Notifications
 13. Tasks 
