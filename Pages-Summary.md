@@ -1,6 +1,5 @@
 1. Login 
-2. Landing Page
-Dynamic and customizable overview of information from menus and sub-menus of the page, max 12 showing, in grid form.
+2. Landing Page:  Dynamic and customizable overview of information from menus and sub-menus of the page, max 12 showing, in grid form.
 3. Search Tool
 
 4. Watchlist
